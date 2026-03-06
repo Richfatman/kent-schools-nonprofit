@@ -1,0 +1,13 @@
+pandas>=2.0
+numpy>=1.24
+matplotlib>=3.7
+seaborn>=0.12
+plotly>=5.14
+streamlit>=1.25
+qrcode[pil]>=7.4
+Pillow>=10.0
+reportlab>=4.0
+requests>=2.31
+jupyter>=1.0
+notebook>=7.0
+ipykernel>=6.0

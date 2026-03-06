@@ -1,0 +1,21 @@
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+.env
+*.egg-info/
+dist/
+build/
+.DS_Store
+
+# Downloaded data — regenerate with: python3 download_ospi_data.py
+data/ospi/*.csv
+data/donorschoose/*.csv
+
+# Generated outputs (reproducible from notebooks/src)
+data/ospi/*.png
+data/ospi/school_priority_ranking.csv
+data/ospi/feeder_gap_analysis.csv
+data/teacher_targets.csv
+data/outreach_needed.csv
+posters/
